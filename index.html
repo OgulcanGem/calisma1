@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sayı Tahmini</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+<body>
+    <main class="card">
+        <p class="eyebrow">PYTHON · FASTAPI · SCIKIT-LEARN</p>
+        <h1>AI Sayı Tahmini</h1>
+        <p>0 ile 100 arasında bir sayı tut. Yapay zekâ kaç denemede bulacak?</p>
+        <form id="oyun-formu">
+            <label for="sayi">Tuttuğun sayı</label>
+            <input id="sayi" type="number" min="0" max="100" step="1" placeholder="Örn. 73" required>
+            <button id="tahmin-btn" type="submit">AI tahmin etsin</button>
+            <button id="sifirla-btn" class="secondary" type="button">Yeni oyun</button>
+        </form>
+        <section class="result" aria-live="polite">
+            <span>AI tahmini</span>
+            <strong id="tahmin">—</strong>
+            <p id="mesaj">Henüz tahmin yapılmadı.</p>
+            <div class="stats">
+                <span>Deneme: <b id="deneme">0</b></span>
+                <span>Aralık: <b id="aralik">0 – 100</b></span>
+            </div>
+        </section>
+        <h2>Tahmin geçmişi</h2>
+        <ol id="gecmis"></ol>
+        <a href="/docs" target="_blank" rel="noopener">API dokümantasyonu (Swagger)</a>
+    </main>
+</body>
+</html>
